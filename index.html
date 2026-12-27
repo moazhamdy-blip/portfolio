@@ -86,6 +86,14 @@ a.ct:hover{border-color:rgba(134,197,193,.45);transform:translateY(-3px)}
 @media(max-width:1020px){.feat{grid-template-columns:repeat(2,1fr)}.feat>.pj,.feat>.pj.half{grid-column:auto}}
 @media(max-width:700px){.feat{grid-template-columns:1fr}}
 @media(max-width:600px){.stat:last-child:nth-child(odd){grid-column:1/-1}}
+/* phase 3 blocks */
+.cs3{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin:6px 0 0}.cs3 li{font-size:14.5px}
+.cs3 .sys{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}.cs3 .sys span{font-size:12px;color:#d5e0f2;border:1px solid var(--line);background:rgba(255,255,255,.03);border-radius:99px;padding:3px 10px}
+ul.calc{margin:0 0 4px}
+.grid.g2{grid-template-columns:repeat(2,1fr)}
+.card a.to{display:inline-block;margin-top:14px;font-size:13.5px;font-weight:600;text-decoration:none}.card a.to:after{content:" \2192"}.card a.to:hover{text-decoration:underline}
+@media(max-width:900px){.cs3{grid-template-columns:1fr;gap:6px}}
+@media(max-width:760px){.grid.g2{grid-template-columns:1fr}}
 /* experience timeline */
 .tl{position:relative;margin:14px 0 0 7px;border-left:1px solid rgba(134,197,193,.28)}
 .ti{display:grid;grid-template-columns:190px 1fr;gap:6px 30px;padding:0 0 38px 30px;position:relative}.ti:last-child{padding-bottom:4px}
@@ -152,7 +160,7 @@ footer{border-top:1px solid var(--line);padding:64px 0;font-size:14px;color:var(
 <nav class="top" aria-label="Sections"><div class="w"><b>MOAZ HAMDY</b><div><a href="#profile">Profile</a><a href="#projects">Projects</a><a href="#power">Power</a><a href="#lighting">Lighting</a><a href="#low-current">Low Current</a><a href="#bim">BIM</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></div></nav>
 
 <header class="hero"><div class="w">
-<span class="k">Engineering Portfolio</span>
+<span class="k">Electrical Design Portfolio</span>
 <h1>Moaz Hamdy</h1>
 <p class="t">Electrical Design Engineer</p>
 <p class="s">Power Distribution | Lighting Design | Low Current Systems | BIM</p>
@@ -170,13 +178,11 @@ footer{border-top:1px solid var(--line);padding:64px 0;font-size:14px;color:var(
 
 <section id="competencies"><div class="w rv">
 <p class="eyebrow">Core Technical Competencies</p><h2 class="big">Power, lighting, low current and BIM</h2>
-<div class="grid">
-<div class="card"><b>Power Distribution</b><span>LV/MV single line diagrams, panel schedules, power and lighting layouts, mechanical power, cable routing and electrical rooms</span></div>
-<div class="card"><b>Calculations and Studies</b><span>ETAP voltage-drop and IEC 60909 short-circuit studies, load estimation and calculation notes for the utility authority</span></div>
-<div class="card"><b>Earthing, Lightning, EV and PV</b><span>Earthing layouts, lightning protection, EV charging and PV systems</span></div>
-<div class="card"><b>Lighting Design</b><span>DIALux Evo studies: interior, exterior, sports and facade lighting, illuminance and uniformity analysis, DMX512 facade control design</span></div>
-<div class="card"><b>Low Current Systems</b><span>Fire alarm, telecom, CCTV, access control, parking, sound system and disabled toilet alarm, with riser diagrams and low-current cable routing</span></div>
-<div class="card"><b>BIM and Coordination</b><span>Revit electrical modeling, schedules and sheets, Navisworks clash detection and resolution, coordination of electrical rooms and shafts</span></div>
+<div class="grid g2">
+<div class="card"><b>Power Distribution</b><span>LV/MV single line diagrams and panel schedules; lighting, power and mechanical power layouts; cable routing and electrical rooms; earthing, lightning protection, EV charging and PV. ETAP voltage-drop and IEC 60909 short-circuit studies, and load calculation notes for the utility authority.</span><a class="to" href="#power">Drawings and studies</a></div>
+<div class="card"><b>Lighting Design</b><span>DIALux Evo studies for interior, exterior, sports and facade lighting: illuminance and uniformity analysis, luminaire layouts and renders, and a DMX512 facade control design.</span><a class="to" href="#lighting">Lighting studies</a></div>
+<div class="card"><b>Low Current Systems</b><span>Fire alarm, telecom, CCTV, access control, parking, sound system and disabled toilet alarm layouts, riser diagrams and low-current cable routing.</span><a class="to" href="#low-current">Layouts and risers</a></div>
+<div class="card"><b>BIM &amp; Coordination</b><span>Revit electrical modeling, panel schedules, quantities and sheets; Navisworks clash detection and resolution; coordination of electrical rooms, shafts and service spaces with the architectural and mechanical design.</span><a class="to" href="#bim">BIM workflow</a></div>
 </div>
 <p class="addl">Additional: KNX building automation (KNX Partner certified: Basic, Advanced and Advanced HVAC) and ETS.</p>
 </div></section>
@@ -194,7 +200,7 @@ footer{border-top:1px solid var(--line);padding:64px 0;font-size:14px;color:var(
 <h4 class="sub">Supporting projects</h4>
 <div class="proj">
 <div class="pj"><span class="ty">Commercial + office + hotel</span><h5>Mixed-Use Tower</h5><div class="ar">24,900<small>m²</small></div><div class="al">3 basements · ground · 15 floors</div><div class="sys"><span>Lighting</span><span>Power</span><span>Mechanical power</span><span>Earthing</span><span>Lightning</span><span>EV</span><span>PV</span><span>SLD</span><span>ETAP</span><span>Low current</span><span>Risers</span></div></div>
-<div class="pj"><span class="ty">Administrative</span><h5>Office Building</h5><div class="ar">22,900<small>m²</small></div><div class="al">2 basements · ground · 9 floors</div><div class="sys"><span>Lighting</span><span>Power</span><span>Mechanical power</span><span>Cable routing</span><span>PV</span><span>SLD</span><span>ETAP</span><span>Fire alarm</span><span>Low current</span><span>Risers</span></div></div>
+<a class="pj" href="#office"><span class="ty">Administrative</span><h5>Office Building</h5><div class="ar">22,900<small>m²</small></div><div class="al">2 basements · ground · 9 floors</div><div class="sys"><span>Lighting</span><span>Power</span><span>Mechanical power</span><span>Cable routing</span><span>PV</span><span>SLD</span><span>ETAP</span><span>Fire alarm</span><span>Low current</span><span>Risers</span></div><span class="go">View</span></a>
 <a class="pj" href="#facade"><span class="ty">Saudi Arabia · facade</span><h5>Hotel Facade Lighting</h5><p>Linear facade lighting along the screen edges, with a DMX512 RGBW control system design.</p><span class="go">View</span></a>
 <a class="pj" href="#knx"><span class="ty">Saudi Arabia · offices</span><h5>KNX Smart Building</h5><p>KNX automation and lighting shop drawings, riser diagrams and DIALux reports for offices in Makkah and Madinah.</p><span class="go">View</span></a>
 </div>
@@ -204,23 +210,44 @@ footer{border-top:1px solid var(--line);padding:64px 0;font-size:14px;color:var(
 <div id="mall-1" class="case"><div class="w rv">
 <div class="no">Case study · Mall 01</div><h3>Mixed-Use Mall, 41,700 m²</h3>
 <div class="chips"><span class="hl">3 basements · ground · 15 floors</span><span class="hl">Administrative and commercial</span><span>New Administrative Capital, Egypt</span><span>Electrical + Low Current</span><span>AutoCAD · ETAP</span></div>
+<h4>Overview</h4>
 <p class="lead">A mixed-use development with a documented load study, MV/LV distribution, standby generation and low-current deliverables prepared for authority submission. Each system is shown on a representative floor.</p>
-<div class="two"><div><h4>Power systems</h4><ul><li>MV/LV distribution: 22/0.4 kV dry-type transformers, RMUs and main distribution boards</li><li>Standby generator serving lighting, smoke extract and stair pressurization EMCC panels, lifts and pumps</li><li>ETAP voltage-drop and short-circuit studies</li></ul></div>
-<div><h4>Also documented</h4><ul><li>Lightning protection calculation (IEC)</li><li>RMU, transformer and MDB room drawings and sections</li><li>Low-current checklist: telecom ONT units, CCTV outlets and smart meters</li></ul></div></div>
-<h4 class="sub">Selected deliverables</h4><div class="sysgrid cadshot"><figure><img loading="lazy" src="assets/mall-1/lighting.jpg" alt="Lighting, second basement"><figcaption>Lighting, second basement</figcaption></figure><figure><img loading="lazy" src="assets/mall-1/power.jpg" alt="Power, third floor"><figcaption>Power, third floor</figcaption></figure><figure><img loading="lazy" src="assets/mall-1/sld1.jpg" alt="Single line diagram, part 1"><figcaption>Single line diagram, part 1</figcaption></figure><figure><img loading="lazy" src="assets/mall-1/panel.jpg" alt="Panel schedule (DB / panelboard)"><figcaption>Panel schedule (DB / panelboard)</figcaption></figure><figure><img loading="lazy" src="assets/mall-1/fire1.jpg" alt="Fire alarm, fourth floor"><figcaption>Fire alarm, fourth floor</figcaption></figure><figure><img loading="lazy" src="assets/mall-1/riser_fire.jpg" alt="Fire alarm riser"><figcaption>Fire alarm riser</figcaption></figure></div>
+<div class="cs3">
+<div><h4>Scope</h4><ul><li>Lighting, power, mechanical power and cable routing layouts</li><li>Earthing, lightning protection, EV charging and PV</li><li>Single line diagrams and panel schedules</li><li>RMU, transformer and MDB room drawings and sections</li><li>Low-current systems with riser diagrams</li><li>Low-current checklist: telecom ONT units, CCTV outlets and smart meters</li></ul></div>
+<div><h4>My responsibilities</h4><ul><li>Designed the electrical package: lighting, power, mechanical power, cable routing, earthing, EV and PV</li><li>Produced the LV/MV single line diagrams and panel schedules</li><li>Produced the ETAP voltage-drop and short-circuit studies</li><li>Prepared the low-current documentation and riser diagrams</li><li>Coordinated electrical rooms, shafts and service spaces with the architectural and mechanical design</li><li>Compiled the load calculation notes for the utility authority</li></ul></div>
+<div><h4>Engineering systems</h4><ul><li>MV/LV distribution: 22/0.4 kV dry-type transformers, RMUs and main distribution boards</li><li>Standby generator serving lighting, smoke extract and stair pressurization EMCC panels, lifts and pumps</li></ul><div class="sys"><span>Lighting</span><span>Power</span><span>Mechanical power</span><span>Earthing</span><span>Lightning</span><span>EV</span><span>PV</span><span>SLD</span><span>ETAP</span><span>Low current</span><span>Risers</span></div></div>
+</div>
+<h4 class="sub">Technical calculations</h4>
+<ul class="calc"><li>ETAP voltage-drop and short-circuit studies for MDB-01 and the EMDB</li><li>Lightning protection calculation (IEC)</li><li>Load calculation notes for the utility authority</li></ul>
 <div class="gal"><figure><img loading="lazy" src="assets/mall-1/vd.jpg" alt="Voltage drop study: MDB-01 (part 1) and EMDB (part 2)"><figcaption>Voltage drop study: MDB-01 (part 1) and EMDB (part 2)</figcaption></figure><figure><img loading="lazy" src="assets/mall-1/sc.jpg" alt="Short-circuit study: MDB-01 (part 1) and EMDB (part 2)"><figcaption>Short-circuit study: MDB-01 (part 1) and EMDB (part 2)</figcaption></figure></div>
+<h4 class="sub">Selected deliverables</h4><div class="sysgrid cadshot"><figure><img loading="lazy" src="assets/mall-1/lighting.jpg" alt="Lighting, second basement"><figcaption>Lighting, second basement</figcaption></figure><figure><img loading="lazy" src="assets/mall-1/power.jpg" alt="Power, third floor"><figcaption>Power, third floor</figcaption></figure><figure><img loading="lazy" src="assets/mall-1/sld1.jpg" alt="Single line diagram, part 1"><figcaption>Single line diagram, part 1</figcaption></figure><figure><img loading="lazy" src="assets/mall-1/panel.jpg" alt="Panel schedule (DB / panelboard)"><figcaption>Panel schedule (DB / panelboard)</figcaption></figure><figure><img loading="lazy" src="assets/mall-1/fire1.jpg" alt="Fire alarm, fourth floor"><figcaption>Fire alarm, fourth floor</figcaption></figure><figure><img loading="lazy" src="assets/mall-1/riser_fire.jpg" alt="Fire alarm riser"><figcaption>Fire alarm riser</figcaption></figure></div>
 <p class="more">All drawings of this project: <a href="#power">Electrical power design</a> · <a href="#low-current">Low current systems</a></p>
 </div></div>
 
 <div id="mall-2" class="case"><div class="w rv">
 <div class="no">Case study · Mall 02</div><h3>Mixed-Use Mall, 25,600 m²</h3>
 <div class="chips"><span class="hl">3 basements · ground · 11 floors</span><span class="hl">Administrative and commercial</span><span>New Administrative Capital, Egypt</span><span>Electrical + Low Current</span><span>AutoCAD · ETAP · Revit MEP</span></div>
+<h4>Overview</h4>
 <p class="lead">A mixed-use development combining administrative and commercial areas, designed from early coordination of electrical rooms and shafts through calculations, single line diagrams and riser diagrams. The drawings are AutoCAD screenshots, each system shown on a representative floor.</p>
 <h4>Design workflow</h4>
 <div class="steps"><span>Architectural coordination</span><span>Electrical room and shaft planning</span><span>Lighting and power</span><span>Mechanical power</span><span>Cable routing</span><span>ETAP: voltage drop and short circuit</span><span>SLD and panel schedules</span><span>Low current</span><span>Riser diagrams</span></div>
-<div class="two"><div><h4>Power systems</h4><ul><li>MV/LV distribution: 22/0.4 kV dry-type transformers fed through RMUs</li><li>Standby generator serving lighting, smoke extract and stair pressurization EMCC panels, lifts and pumps</li><li>ETAP voltage-drop and short-circuit studies for the main distribution boards, with a power-factor correction bank</li></ul></div><div><h4>Scope</h4><ul><li>Plans from Basement 3 to the 11th floor, roof and upper roof</li><li>Single line diagrams (6 sheets) and PV system on the roof</li><li>Electrical room plans and sections, MV cable routing, panel schedules (DB, EDB, EMDB, MDB, SMDB, EMCC/MCC)</li></ul></div></div>
-<h4 class="sub">Selected deliverables</h4><div class="sysgrid cadshot"><figure><img loading="lazy" src="assets/mall-2/lighting.jpg" alt="Lighting, seventh floor"><figcaption>Lighting, seventh floor</figcaption></figure><figure><img loading="lazy" src="assets/mall-2/power.jpg" alt="Power"><figcaption>Power</figcaption></figure><figure><img loading="lazy" src="assets/mall-2/sld1.jpg" alt="Single line diagram, part 1"><figcaption>Single line diagram, part 1</figcaption></figure><figure><img loading="lazy" src="assets/mall-2/panel.jpg" alt="Panel schedule (MDB)"><figcaption>Panel schedule (MDB)</figcaption></figure><figure><img loading="lazy" src="assets/mall-2/vd.jpg" alt="Voltage drop study (ETAP)"><figcaption>Voltage drop study (ETAP)</figcaption></figure><figure><img loading="lazy" src="assets/mall-2/sc.jpg" alt="Short-circuit study (ETAP)"><figcaption>Short-circuit study (ETAP)</figcaption></figure><figure><img loading="lazy" src="assets/mall-2/fire1.jpg" alt="Fire alarm"><figcaption>Fire alarm</figcaption></figure><figure><img loading="lazy" src="assets/mall-2/riser_fire.jpg" alt="Fire alarm riser"><figcaption>Fire alarm riser</figcaption></figure></div>
+<div class="cs3">
+<div><h4>Scope</h4><ul><li>Plans from Basement 3 to the 11th floor, roof and upper roof</li><li>Single line diagrams (6 sheets) and PV system on the roof</li><li>Electrical room plans and sections, MV cable routing, panel schedules (DB, EDB, EMDB, MDB, SMDB, EMCC/MCC)</li><li>Low-current systems with riser diagrams</li></ul></div>
+<div><h4>My responsibilities</h4><ul><li>Designed the electrical package: lighting, power, mechanical power, cable routing, earthing, EV and PV</li><li>Produced the LV/MV single line diagrams and panel schedules</li><li>Produced the ETAP voltage-drop and short-circuit studies</li><li>Prepared the low-current documentation and riser diagrams</li><li>Coordinated electrical rooms, shafts and service spaces with the architectural and mechanical design</li><li>Compiled the load calculation notes for the utility authority</li></ul></div>
+<div><h4>Engineering systems</h4><ul><li>MV/LV distribution: 22/0.4 kV dry-type transformers fed through RMUs</li><li>Standby generator serving lighting, smoke extract and stair pressurization EMCC panels, lifts and pumps</li><li>Main distribution boards with a power-factor correction bank</li></ul><div class="sys"><span>Electrical rooms</span><span>Lighting</span><span>Power</span><span>Mechanical power</span><span>Earthing</span><span>PV</span><span>SLD</span><span>ETAP</span><span>Low current</span><span>Risers</span></div></div>
+</div>
+<h4 class="sub">Technical calculations</h4>
+<ul class="calc"><li>ETAP voltage-drop and short-circuit studies for the main distribution boards</li><li>Load calculation notes for the utility authority</li></ul>
+<div class="gal"><figure><img loading="lazy" src="assets/mall-2/vd.jpg" alt="Voltage drop study (ETAP)"><figcaption>Voltage drop study (ETAP)</figcaption></figure><figure><img loading="lazy" src="assets/mall-2/sc.jpg" alt="Short-circuit study (ETAP)"><figcaption>Short-circuit study (ETAP)</figcaption></figure></div>
+<h4 class="sub">Selected deliverables</h4><div class="sysgrid cadshot"><figure><img loading="lazy" src="assets/mall-2/lighting.jpg" alt="Lighting, seventh floor"><figcaption>Lighting, seventh floor</figcaption></figure><figure><img loading="lazy" src="assets/mall-2/power.jpg" alt="Power"><figcaption>Power</figcaption></figure><figure><img loading="lazy" src="assets/mall-2/sld1.jpg" alt="Single line diagram, part 1"><figcaption>Single line diagram, part 1</figcaption></figure><figure><img loading="lazy" src="assets/mall-2/panel.jpg" alt="Panel schedule (MDB)"><figcaption>Panel schedule (MDB)</figcaption></figure><figure><img loading="lazy" src="assets/mall-2/fire1.jpg" alt="Fire alarm"><figcaption>Fire alarm</figcaption></figure><figure><img loading="lazy" src="assets/mall-2/riser_fire.jpg" alt="Fire alarm riser"><figcaption>Fire alarm riser</figcaption></figure></div>
 <p class="more">All drawings of this project: <a href="#power">Electrical power design</a> · <a href="#low-current">Low current systems</a></p>
+</div></div>
+
+<div id="office" class="case"><div class="w rv">
+<div class="no">Supporting project · Office building</div><h3>Office Building, 22,900 m²</h3>
+<div class="chips"><span class="hl">2 basements · ground · 9 floors</span><span class="hl">Administrative</span><span>New Administrative Capital, Egypt</span><span>Electrical + Low Current</span></div>
+<p class="lead">First-basement lighting, power, cable routing and EV charging layouts, the PV system diagram, and a voltage-drop calculation for the public address system.</p>
+<div class="sysgrid cadshot blue"><figure><img loading="lazy" src="assets/cad/office-bldg_lighting.jpg" alt="Office building: Lighting, first basement"><figcaption>Lighting, first basement</figcaption></figure><figure><img loading="lazy" src="assets/cad/office-bldg_power.jpg" alt="Office building: Power, first basement"><figcaption>Power, first basement</figcaption></figure><figure><img loading="lazy" src="assets/cad/office-bldg_cable.jpg" alt="Office building: Cable routing, first basement"><figcaption>Cable routing, first basement</figcaption></figure><figure><img loading="lazy" src="assets/cad/office-bldg_ev.jpg" alt="Office building: EV charging, first basement"><figcaption>EV charging, first basement</figcaption></figure><figure><img loading="lazy" src="assets/cad/office-bldg_pv.jpg" alt="Office building: PV system diagram"><figcaption>PV system diagram</figcaption></figure><figure><img loading="lazy" src="assets/cad/office-bldg_sound_vd.jpg" alt="Office building: Voltage drop calculation for the public address system, ground floor"><figcaption>Voltage drop calculation for the public address system, ground floor</figcaption></figure></div>
 </div></div>
 
 <section id="power"><div class="w rv">
